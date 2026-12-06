@@ -8,6 +8,8 @@ Read the following two resources before working through the starter notebook. No
 
 This article introduces computer vision, image classification, neural networks and practical applications. Consider how an online marketplace might use a classifier to identify vehicle body types and why photographs of the same object may contain different visual information.
 
+[PDF copy](IBM_Computer_Vision.pdf)
+
 **Questions to consider**
 - How does image classification differ from object detection?
 - What visual features might help distinguish sedans, SUVs and pickup trucks?
@@ -18,6 +20,8 @@ This article introduces computer vision, image classification, neural networks a
 **Sasank Chilamkurthy — [Transfer Learning for Computer Vision Tutorial](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial) (PyTorch)**
 
 This tutorial demonstrates how to adapt a pretrained neural network, including ResNet-18, to a new image classification task. Focus on data preparation, pretrained weights, fine-tuning, training and validation. You do not need to reproduce the tutorial's separate example dataset.
+
+[PDF copy](PyTorch_Transfer_Learning.pdf)
 
 **Questions to consider**
 - Why use a pretrained model rather than train from scratch?
