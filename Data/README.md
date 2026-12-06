@@ -1,17 +1,41 @@
-# Data
+# Data — Start Here
 
-This case study uses a cleaned subset of DVM-CAR containing 2,580 photographs from 860 vehicle listings. Every listing includes one front, one side and one rear photograph. Images are 300 × 300 pixels.
+## Which file do I need?
 
-## Download
+**[Download DVM_Cleaned_Data.zip](https://github.com/shawnchen17035/DS4002-Project-3/releases/download/data-v1.0/DVM_Cleaned_Data.zip)**
 
-1. Download [DVM_Cleaned_Data.zip](https://github.com/shawnchen17035/DS4002-Project-3/releases/download/data-v1.0/DVM_Cleaned_Data.zip).
-2. Extract the archive and keep the `Photos/` directory and the accompanying CSV files together.
-3. Use [manifest.csv](manifest.csv) to explore the metadata, or use the original partition manifests included in the archive: `train_manifest.csv`, `validation_manifest.csv` and `test_manifest.csv`.
-4. Locate each photograph using its `Extracted_path`, relative to the dataset root containing `Photos/`.
+This is the only data archive needed to run the notebook. It contains all 2,580 photographs and the three CSV files defining the training, validation and test sets. It is hosted in the original Project 3 repository because of its size.
 
-The image archive is hosted separately because of its size. Download the named ZIP, not the automatically generated GitHub source-code ZIP.
+## Option 1 — Google Colab (recommended)
 
-## Files
+1. [Open the starter notebook in Google Colab](https://colab.research.google.com/github/shawnchen17035/DS4002-CS3/blob/main/Scripts/Vehicle_Viewpoint_Starter.ipynb).
+2. Save a copy to your Drive and select a GPU runtime if available.
+3. Run sections 1 and 2. Section 2 automatically downloads and extracts the correct ZIP file.
+4. Run section 3 to verify that the data loaded correctly.
+
+**You do not need to download or unzip anything manually if the automatic download works.**
+
+## Option 2 — If the automatic download fails
+
+1. Click the download link above to save `DVM_Cleaned_Data.zip` to your computer.
+2. Keep the ZIP intact; do not rename or extract it.
+3. When section 2 of the Colab notebook prompts you to upload a file, choose `DVM_Cleaned_Data.zip`.
+4. Wait for the notebook to finish extracting it, then continue with section 3.
+
+Do not download GitHub's Source code (zip) or upload `manifest.csv` instead. Neither contains the photographs needed for training.
+
+## What is inside the ZIP?
+
+- `Photos/`: the vehicle photographs (300 × 300 pixels).
+- `train_manifest.csv`: training records.
+- `validation_manifest.csv`: validation records.
+- `test_manifest.csv`: test records.
+
+The notebook automatically locates these files. Each image's `Extracted_path` is relative to the dataset root containing `Photos/`.
+
+## What are the other files in this Data folder?
+
+These are reference files for exploring and understanding the dataset. You do not need to download them separately to run the Colab notebook.
 
 | File | Description |
 | --- | --- |
