@@ -14,8 +14,8 @@ In this case study, you will investigate whether front, side and rear photograph
 
 | Item | Description |
 | --- | --- |
-| Hook | Introduces the business scenario, research question and deliverable. |
-| Rubric | Outlines the assignment requirements and expectations. |
+| [Hook](Hook.pdf) | Introduces the business scenario, research question and deliverable. |
+| [Rubric](Rubric.pdf) | Outlines the assignment requirements and expectations. |
 | [Data](Data/) | Dataset access and documentation for the vehicle photographs. |
 | [Scripts](Scripts/) | Starter code for exploring the data, training an image classification model and evaluating its performance. |
 | [Supplemental Materials](Supplemental%20Materials/) | Readings introducing relevant computer vision and machine learning concepts. |
